@@ -1,0 +1,21 @@
+# Floodrop Public Website
+
+Public-facing product website built with Next.js, TypeScript and Tailwind CSS.
+It currently presents Floodrop Parcel. Future-product website cards remain commented out until their public release.
+
+No backend or API is connected. The route preview is a frontend-only interaction.
+
+## Routes and structure
+
+- `/` — public homepage assembled from `components/home/*`
+- `/parcel` — dedicated Floodrop Parcel product route
+- `components/layout/*` — shared header, footer, logo and navigation
+- `components/parcel/*` — Parcel-specific presentation components
+
+```bash
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000`.
+# floodrop_public_website
