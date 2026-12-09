@@ -1,0 +1,73 @@
+Floodrop Privacy Policy
+
+Carry United Solutions Private Limited (CIN: U62091BR2025PTC079837)
+
+REVIEW DRAFT  |  Version 1.0  |  Effective date: to be approved before publication
+
+1. Scope and identity
+
+This notice applies to Floodrop websites, Android and iOS applications and related support services operated by the Company. It covers visitors, registered senders and travellers, authorised handover persons and receivers, including receivers who do not have an account. It does not purport to govern unrelated products of the Company. Read it with the applicable Platform Terms and product policies.
+
+2. Personal information and sources
+
+We collect information supplied in registration and profile management, including legal name, mobile number, email, gender, photograph and occupation where requested. We receive emergency contact details, ratings and reviews, and information supplied in communications. A sender supplies the receiver's name and mobile number; the sender must have authority to provide those details and inform the receiver of the intended delivery. We may obtain verification information from authorised identity providers and transaction information from payment providers.
+
+3. Identity and traveller verification
+
+Travellers must complete KYC before accepting parcels. DigiLocker and live selfie face matching are used in the declared verification workflow. Identity information may include Aadhaar-related information, government-ID address, address proof, optional employment ID and workplace details. Selfies and verification results are retained subject to applicable law. Identity documents may be stored only to the extent legally permitted and necessary; no permission to retain full Aadhaar numbers, authentication biometrics or unrestricted document copies is implied by this notice. Verification does not guarantee honesty or future conduct. We may request reasonable re-verification.
+
+4. Journey and parcel information
+
+We process journey dates, source and destination, pickup/drop points, ticket/PNR details where applicable, driving licence and journey declarations for private vehicles, parcel descriptions, categories, photographs, declared values and weights, booking status, handover verification and incident reports. We use these to establish eligibility, match users, coordinate delivery, prevent misuse and investigate disputes.
+
+5. Location and device permissions
+
+Sender location is used in relevant features, including mandatory pickup location verification. Traveller background location is limited to active parcel delivery. Sender-facing tracking displays delivery status and estimated arrival rather than a live GPS feed. Receiver tracking uses a secure link. Users may disable permissions, although dependent features may stop working. Camera, gallery and file access support document and parcel submissions; precise or approximate location supports matching and handover; notifications support operational alerts. Contacts and phone permissions, where requested, must be limited to disclosed features and may not be used for unrelated harvesting.
+
+6. Technical and usage data
+
+We may process IP address, device model and identifiers, OS and app version, network and browser information, login history, crash reports, usage analytics, search activity and advertising identifiers where enabled and lawfully permitted. These support diagnostics, security, service performance and measurement. Third-party advertising is not currently offered; any introduction requires updated disclosure and applicable choices.
+
+7. Communications and records
+
+We process in-app chats, support conversations and, where disclosed and recorded, support calls. Booking, journey, payment, refund, complaint, OTP verification and terms acceptance records support operations and evidence preservation. Users must not share OTPs or private information before the relevant handover. Receiver information is used for delivery, OTP, tracking and related support, not unsolicited promotions.
+
+8. Financial information
+
+Cashfree supports payment collection and eligible payout processing. We retain necessary bank account and UPI details and transaction references for verification, settlement, reconciliation, refunds and statutory records. We do not collect or store card credentials, CVV or UPI PIN. Payment providers may process payment information under their own notices and regulatory obligations.
+
+9. Purposes and processing choices
+
+Information is processed to administer accounts, authenticate users, verify identity and travel, match bookings, communicate status, facilitate payments, provide customer support, investigate fraud, resolve complaints, maintain records and comply with law. Aggregated or properly anonymised analytics may be used to improve products. AI-based processing of personal information is subject to appropriate notice and lawful basis; this notice does not authorise unrelated model training or undisclosed automated decisions. Consent is sought where required and may be withdrawn for applicable processing.
+
+10. Sharing with participants
+
+After booking confirmation, relevant name, profile, contact and booking information may be shared between sender and traveller for coordination. Receiver details are limited to delivery needs. KYC documents, bank details and employment information are not routinely disclosed to other participants. Tracking links should be protected from unauthorised access. Information may be shared with authorised service providers for defined functions and with competent authorities where legally permitted or required.
+
+11. Service providers and transfers
+
+Cashfree and DigiLocker are identified service providers. Other categories may include hosting, databases, maps, messaging, notifications, analytics, crash reporting and security. Only providers actually engaged may receive necessary data under applicable safeguards. Processing locations and any cross-border transfers depend on verified deployment and applicable restrictions. We do not sell personal information.
+
+12. Marketing and user content
+
+Transactional communications may be sent by SMS, WhatsApp, app or email as necessary. Promotional messages depend on applicable consent and preferences, with opt-out mechanisms. Marketing use of user content requires separate appropriate consent. Private parcel information, identity documents and confidential data are excluded from marketing. Refer to the Cookie Policy for website tracking choices.
+
+13. Security and retention
+
+The confirmed safeguards include HTTPS and restricted access. No system can guarantee absolute security. Access is limited according to legitimate operational need. Data is retained only for necessary purposes and applicable legal, tax, fraud prevention and dispute obligations. Retention periods differ by data type and purpose; account closure does not automatically erase records required by law. Records no longer needed should be deleted or appropriately anonymised. Security incidents will be handled and notified as required by applicable law.
+
+14. Rights and account deletion
+
+Users may contact support to request access, correction, applicable erasure, consent withdrawal or grievance resolution, subject to identity verification and applicable law. Account deletion requests may be submitted through the website or email. Active transactions and legal obligations may require limited retention; this does not eliminate statutory data rights. Where applicable, users may exercise other rights provided by data protection law, including nomination and escalation to the competent authority.
+
+15. Eligibility and changes
+
+Floodrop registration is restricted to Indian citizens aged 18 or over. We do not knowingly provide registered services to minors. If an ineligible account is identified, appropriate restrictions and lawful data handling apply. Changes to this notice will be communicated on the website and app, with material-change notifications and renewed consent where required.
+
+Applicable law and preservation of rights
+
+Nothing in this document excludes a liability, remedy or consumer right that cannot lawfully be excluded. Indian law governs. Courts at Ranchi, Jharkhand may be approached where competent, without restricting access to other competent courts, consumer commissions, police or statutory authorities. Internal grievance resolution is encouraged but is not a precondition to statutory remedies.
+
+Contact information
+
+Registered office: Katsa, Devi Sthan, Block-Amnour, Chapra, Saran, Bihar 841311. Corporate office: C WARD, NO 3, 1ST FLOOR, HOLDING NO 18, Morabadi, Ranchi, Jharkhand 834008. Website: https://www.floodrop.com. Company website: https://www.carryunited.com. Support: support@floodrop.com; +91 99557 39557. Grievance Officer: Roushan Kumar; Roushan@floodrop.com.

@@ -1,0 +1,41 @@
+Cookie Policy
+
+Carry United Solutions Private Limited (CIN: U62091BR2025PTC079837)
+
+REVIEW DRAFT  |  Version 1.0  |  Effective date: to be approved before publication
+
+1. Scope
+
+This policy applies to Floodrop website cookies and comparable browser technologies. Read it with the Floodrop Privacy Policy. Mobile SDK and device permission practices are described in the Privacy Policy.
+
+2. Essential technologies
+
+Essential cookies may support session continuity, authentication, security, fraud prevention, preferences and core website functions. Blocking these may prevent features from functioning properly. Essential use must remain proportionate to the service requested.
+
+3. Analytics technologies
+
+Analytics may measure page visits, device and browser characteristics, navigation patterns and service performance. Aggregated or anonymised analysis supports improvements. Non-essential analytics choices will be provided as required by applicable law.
+
+4. Marketing technologies
+
+Marketing cookies may support campaign measurement and preference-based communications where enabled and lawfully permitted. Third-party advertising is a future feature and is not represented as currently active. Marketing and advertising identifiers should not be used beyond disclosed purposes without appropriate permission.
+
+5. Third-party technologies
+
+Website features may depend on analytics, maps, security and other service providers. Actual cookie names, domains, lifetimes and providers must reflect the deployed website. Third-party notices may apply to their own processing. We do not sell personal information.
+
+6. User choices
+
+Users may manage browser cookie settings and available website consent controls. Rejecting non-essential cookies should not prevent access to essential services. Consent may be withdrawn where applicable; clearing browser data may reset preferences.
+
+7. Retention and updates
+
+Cookie lifetimes depend on purpose and configuration; session cookies generally end with a session and persistent cookies may remain for configured periods. Actual lifetimes will be disclosed where required. Material changes are communicated through the website and applicable notices.
+
+Applicable law and preservation of rights
+
+Nothing in this document excludes a liability, remedy or consumer right that cannot lawfully be excluded. Indian law governs. Courts at Ranchi, Jharkhand may be approached where competent, without restricting access to other competent courts, consumer commissions, police or statutory authorities. Internal grievance resolution is encouraged but is not a precondition to statutory remedies.
+
+Contact information
+
+Registered office: Katsa, Devi Sthan, Block-Amnour, Chapra, Saran, Bihar 841311. Corporate office: C WARD, NO 3, 1ST FLOOR, HOLDING NO 18, Morabadi, Ranchi, Jharkhand 834008. Website: https://www.floodrop.com. Company website: https://www.carryunited.com. Support: support@floodrop.com; +91 99557 39557. Grievance Officer: Roushan Kumar; Roushan@floodrop.com.

@@ -1,0 +1,65 @@
+Sender Terms and Conditions
+
+Carry United Solutions Private Limited (CIN: U62091BR2025PTC079837)
+
+REVIEW DRAFT  |  Version 1.0  |  Effective date: to be approved before publication
+
+1. Agreement and service
+
+These Terms apply to persons booking Floodrop Parcel direct P2P delivery and to relevant receiver arrangements. Registration acceptance of the applicable agreements creates the electronic contractual framework. Floodrop facilitates matching, verification, tracking, payments and support; the selected traveller carries the parcel. No hub, warehouse or doorstep service is provided. Other policies supplement these Terms.
+
+2. Eligibility and authority
+
+A sender must be an Indian citizen aged 18 or older with verified mobile OTP and basic profile. One account per person is permitted. The sender must own the parcel or be authorised to send it, and must have authority to provide receiver and authorised handover contact details. Accurate and current information is required.
+
+3. Booking and selection
+
+The sender selects an available traveller from published journeys. The traveller specifies pickup and drop locations, which must be lawful and agreed by the parties. Communication is enabled after booking confirmation. Estimated arrival is not a guaranteed delivery time. Journey availability depends on actual traveller schedules and operator permissions.
+
+4. Parcel eligibility and declarations
+
+Each parcel must weigh no more than 5 kg and have actual value no more than INR 5,000. No fixed platform dimensions currently apply, but safe carrying capacity and transport rules apply. Category, accurate description, booking photograph and actual value are mandatory; purchase invoice is optional. A traveller may carry up to five parcels per journey with combined weight of 5 kg; no combined monetary cap applies. False declarations or attempts to evade limits are prohibited.
+
+5. Contents and packaging
+
+The sender is responsible for safe packaging and lawful contents. Allowed categories remain subject to the Prohibited and Restricted Items Policy and transport rules. Irreplaceable or fragile items are sent with heightened risk and should be avoided where possible. The traveller may request inspection. Unsafe, suspicious or mismatched parcels may be rejected through support; no person is required to accept unlawful goods. Sender must supply legally required supporting documents.
+
+6. Pickup and custody
+
+The sender or authorised pickup person must attend the agreed point, with a one-hour waiting period under applicable rules. Pickup OTP is generated after confirmation and provided to the sender and authorised person. It must be shared only at physical handover; traveller enters it and pickup GPS verification is mandatory. Physical handover and verification mark the normal custody workflow. Actual custody obligations may arise independently of system status. Pickup condition photos are optional but useful evidence.
+
+7. Transit and receiver collection
+
+The traveller carries the parcel on the accepted journey. Sender tracking shows status and estimated arrival. Receiver need not register and may use a secure tracking link. Drop OTP is sent to receiver mobile by SMS and WhatsApp. Receiver name, mobile confirmation and OTP are checked; authorised third-party collection is permitted with authorisation and valid OTP. Receiver may inspect the parcel before confirmation, refuse visible damage and report it or accept with a damage report. Delivery ordinarily completes on physical handover and successful Drop OTP. Exceptional alternative verification requires support approval.
+
+8. OTP security and changes
+
+OTP is currently valid until used; users must keep it confidential until actual handover. Resend or support-assisted verification may be used with security controls. Incorrect receiver number may be corrected before pickup or through verified support procedure. Premature sharing may be considered in an investigation but does not conclusively establish delivery or liability. Do not publish secure tracking links.
+
+9. Waiting, failed delivery and return
+
+Receiver must attend the drop point; traveller must contact receiver and wait 30 minutes. Non-collection is escalated to support and applicable waiting or return charges may apply. Responsibility for return charges depends on the circumstances. No unauthorised third-party deposit is allowed; any exceptional arrangement requires company and sender approval and must be lawful. No transfer to another traveller is permitted. After pickup, cancellation requires support-assisted return or resolution.
+
+10. Price and payment
+
+Price is based on company base pricing plus permitted traveller adjustment. Minimum and maximum charges follow disclosed app policy. The sender sees the final payable amount; legally required price and tax disclosures must be provided. Payment is due after successful delivery through Cashfree, by supported methods. Sender platform fee is currently zero; company bears gateway charges. Tips and promotions may be available. No COD collection is supported. Off-platform payment requires company approval. The Company issues applicable invoices subject to tax law.
+
+11. Non-payment and cancellation
+
+Failure to pay after completed delivery may block future bookings until dues are cleared. Repeated default is reviewed case-by-case. Cancellation before acceptance depends on booking conditions; after acceptance before pickup depends on reason. Sender no-show may trigger cancellation and disclosed penalty. Traveller no-show permits free sender cancellation and appropriate traveller action. Fees and timelines are governed by disclosed applicable rules and mandatory law; refer to Cancellation, Refund and Penalty Policy.
+
+12. Loss, damage and disputes
+
+There is no parcel insurance, guaranteed recovery or voluntary company-funded parcel value reimbursement. Declared value is an eligibility restriction, not compensation. Report incidents through support promptly and retain evidence. The Company investigates and assists settlement or lawful recovery from responsible parties. OTP completion alone does not invalidate a missing contents claim. Compensation is assessed case-by-case, based on evidence and mutually agreed settlement or lawful determination. Delivery fee refunds are distinct from parcel value compensation.
+
+13. User responsibilities and enforcement
+
+False value, prohibited contents, fraudulent complaints, abusive conduct, unauthorised extra arrangements and disclosure of private KYC information may result in investigation, restriction or lawful recovery. Users may be liable for proven losses caused by their violations. The Company may cancel unsafe or unlawful bookings, with applicable remedies preserved. Sender and receiver may access competent authorities independently without company approval.
+
+Applicable law and preservation of rights
+
+Nothing in this document excludes a liability, remedy or consumer right that cannot lawfully be excluded. Indian law governs. Courts at Ranchi, Jharkhand may be approached where competent, without restricting access to other competent courts, consumer commissions, police or statutory authorities. Internal grievance resolution is encouraged but is not a precondition to statutory remedies.
+
+Contact information
+
+Registered office: Katsa, Devi Sthan, Block-Amnour, Chapra, Saran, Bihar 841311. Corporate office: C WARD, NO 3, 1ST FLOOR, HOLDING NO 18, Morabadi, Ranchi, Jharkhand 834008. Website: https://www.floodrop.com. Company website: https://www.carryunited.com. Support: support@floodrop.com; +91 99557 39557. Grievance Officer: Roushan Kumar; Roushan@floodrop.com.
