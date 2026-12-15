@@ -1,15 +1,32 @@
-'use client';
-
-import {ChevronDown} from 'lucide-react';
-import {useState} from 'react';
+import {ArrowRight, BadgeCheck, ChevronDown, ScanFace} from 'lucide-react';
+import Link from 'next/link';
 
 const faqs = [
-  {question: 'What is Floodrop Parcel?', answer: 'Floodrop Parcel is designed for peer-to-peer intercity parcel delivery. Senders create a parcel booking and verified travellers can carry a matched parcel along a journey they already plan to make.'},
-  {question: 'How does a parcel handover work?', answer: 'The Parcel flow is built around clear pickup and drop-off meeting points, receiver details and secure handover steps. Exact instructions are shown inside the relevant booking.'},
-  {question: 'Can I earn by carrying a parcel?', answer: 'Travellers can publish an upcoming intercity journey, review compatible parcel opportunities and choose whether to accept a suitable match.'},
+  {question: 'How are travellers verified?', answer: 'Travellers in India verify their Aadhaar through DigiLocker with their consent. A live selfie is checked for liveness and matched against the Aadhaar photo. Required verification must be completed before publishing a journey or accepting a parcel.'},
+  {question: 'What is Floodrop Parcel?', answer: 'It connects parcel senders with travellers already taking a suitable intercity route.'},
+  {question: 'How do handovers work?', answer: 'Meet at the booking’s pickup and drop-off points. The traveller verifies separate OTPs from the sender and receiver at each handover.'},
+  {question: 'Can I earn by carrying a parcel?', answer: 'Yes. Review the parcel and earning before accepting. Payout becomes eligible after delivery, confirmed sender payment and applicable checks.'},
 ];
 
 export function FaqSection() {
-  const [openFaq, setOpenFaq] = useState(0);
-  return <section id="faqs" className="bg-floodrop-canvas px-5 py-28 sm:px-8"><div className="mx-auto grid max-w-6xl gap-14 lg:grid-cols-[.75fr_1.25fr]"><div><p className="text-sm font-black uppercase tracking-[.2em] text-amber-600">Good to know</p><h2 className="mt-4 text-4xl font-black tracking-[-.055em] text-floodrop-navy">Questions, answered clearly.</h2><p className="mt-5 font-medium leading-7 text-slate-500">A quick introduction to how Floodrop Parcel is intended to work.</p></div><div className="space-y-3">{faqs.map((faq, index) => <div key={faq.question} className="overflow-hidden rounded-2xl border border-slate-200 bg-white"><button className="flex w-full items-center justify-between gap-5 p-5 text-left sm:p-6" onClick={() => setOpenFaq(openFaq === index ? -1 : index)} aria-expanded={openFaq === index} type="button"><span className="font-black text-floodrop-navy">{faq.question}</span><ChevronDown className={`shrink-0 text-slate-400 transition ${openFaq === index ? 'rotate-180' : ''}`} size={20}/></button>{openFaq === index && <p className="px-5 pb-6 font-medium leading-7 text-slate-500 sm:px-6">{faq.answer}</p>}</div>)}</div></div></section>;
+  return (
+    <section id="faqs" className="bg-floodrop-canvas px-5 py-12 sm:px-8 lg:py-16">
+      <div className="mx-auto max-w-4xl">
+        <h2 className="text-3xl font-black tracking-[-.04em] text-floodrop-navy">A few quick answers</h2>
+        <div className="mt-6 space-y-3">
+          {faqs.map((faq, index) => <details key={faq.question} open={index === 0} className="group rounded-2xl border border-slate-200 bg-white">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl p-5 font-bold text-floodrop-navy focus-visible:outline-2 focus-visible:outline-amber-600 [&::-webkit-details-marker]:hidden">{faq.question}<ChevronDown aria-hidden="true" size={18} className="shrink-0 transition group-open:rotate-180"/></summary>
+            <div className="px-5 pb-5">
+              {index === 0 && <div className="mb-3 flex flex-wrap gap-2">
+                <span className="inline-flex items-center gap-2 rounded-lg bg-emerald-50 px-3 py-2 text-xs font-bold text-emerald-800"><BadgeCheck size={16} aria-hidden="true"/>Aadhaar via DigiLocker</span>
+                <span className="inline-flex items-center gap-2 rounded-lg bg-blue-50 px-3 py-2 text-xs font-bold text-blue-800"><ScanFace size={16} aria-hidden="true"/>Live selfie & face match</span>
+              </div>}
+              <p className="text-sm leading-6 text-slate-600">{faq.answer}</p>
+            </div>
+          </details>)}
+        </div>
+        <Link className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-floodrop-navy underline decoration-floodrop-amber underline-offset-4" href="/faqs">See all FAQs <ArrowRight aria-hidden="true" size={16} /></Link>
+      </div>
+    </section>
+  );
 }

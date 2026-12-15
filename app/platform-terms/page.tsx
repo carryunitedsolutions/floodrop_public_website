@@ -1,7 +1,12 @@
 import type {Metadata} from 'next';
 import {LegalPage} from '@/components/legal/legal-page';
 
-export const metadata: Metadata = {title: 'General Platform Terms | Floodrop', description: 'General terms governing use of the Floodrop platform.'};
+export const metadata: Metadata = {
+  title: 'General Platform Terms | Floodrop',
+  description: 'Read the terms for using Floodrop, including account responsibilities, acceptable use, payments and dispute assistance.',
+  keywords: ['Floodrop platform terms', 'Floodrop terms of use', 'parcel platform conditions'],
+  alternates: {canonical: '/platform-terms'},
+};
 
 export default function PlatformTermsPage() {
   return <LegalPage

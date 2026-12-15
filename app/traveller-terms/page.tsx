@@ -1,7 +1,12 @@
 import type {Metadata} from 'next';
 import {LegalPage} from '@/components/legal/legal-page';
 
-export const metadata: Metadata = {title: 'Traveller Terms & Conditions | Floodrop', description: 'Terms applicable to Parcel travellers using Floodrop.'};
+export const metadata: Metadata = {
+  title: 'Traveller Terms & Conditions | Floodrop',
+  description: 'Read Floodrop Parcel traveller terms covering verification, journey commitments, parcel custody, delivery proof and earnings.',
+  keywords: ['Floodrop traveller terms', 'parcel traveller conditions', 'traveller parcel responsibilities'],
+  alternates: {canonical: '/traveller-terms'},
+};
 
 export default function TravellerTermsPage() {
   return <LegalPage

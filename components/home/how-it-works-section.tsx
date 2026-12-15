@@ -1,17 +1,26 @@
-import {PackageCheck, PackageOpen, UsersRound} from 'lucide-react';
+import {ArrowRight, PackageCheck, PackageOpen, UsersRound} from 'lucide-react';
+import Link from 'next/link';
 
 const steps = [
-  {icon: PackageOpen, label: 'Sender', title: 'Create your parcel booking', body: 'Add the route, parcel details, receiver and preferred handover points.'},
-  {icon: UsersRound, label: 'Match', title: 'Find a suitable traveller', body: 'Review a compatible journey and keep the parcel context visible before confirming.'},
-  {icon: PackageCheck, label: 'Handover', title: 'Move with confidence', body: 'Follow pickup, in-transit and drop-off stages through the parcel journey.'},
+  {icon: PackageOpen, title: 'Create a parcel', body: 'Add the route, parcel photo and receiver details.'},
+  {icon: UsersRound, title: 'Match and pay', body: 'Choose a journey. Pay after the traveller accepts.'},
+  {icon: PackageCheck, title: 'Hand over securely', body: 'Use separate OTPs at pickup and receiver drop-off.'},
 ];
 
 export function HowItWorksSection() {
   return (
-    <section id="how-it-works" className="px-5 py-28 sm:px-8 lg:py-36">
+    <section id="how-it-works" className="px-5 py-12 sm:px-8 lg:py-16">
       <div className="mx-auto max-w-7xl">
-        <div className="max-w-3xl"><p className="text-sm font-black uppercase tracking-[.2em] text-amber-600">How Floodrop Parcel works</p><h2 className="text-balance mt-4 text-4xl font-black tracking-[-.055em] text-floodrop-navy sm:text-5xl">One route. Two needs. A smarter connection.</h2><p className="mt-5 text-lg font-medium leading-8 text-slate-500">A sender needs a parcel moved. A traveller is already taking that route. Floodrop helps both sides move through a clear journey.</p></div>
-        <div className="mt-16 grid gap-5 lg:grid-cols-3">{steps.map((item, index) => <article key={item.title} className={`relative overflow-hidden rounded-[2rem] p-8 ${index === 1 ? 'bg-floodrop-amber text-floodrop-navy' : 'border border-slate-200 bg-floodrop-canvas text-floodrop-navy'}`}><div className="flex items-center justify-between"><span className={`grid size-14 place-items-center rounded-2xl ${index === 1 ? 'bg-white/65' : 'bg-white shadow-sm'}`}><item.icon size={25}/></span><span className="text-sm font-black uppercase tracking-[.16em] opacity-45">{item.label}</span></div><h3 className="mt-12 text-2xl font-black tracking-[-.035em]">{item.title}</h3><p className={`mt-3 font-medium leading-7 ${index === 1 ? 'text-floodrop-navy/70' : 'text-slate-500'}`}>{item.body}</p></article>)}</div>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <h2 className="text-3xl font-black tracking-[-.04em] text-floodrop-navy">How it works</h2>
+          <Link href="/how-it-works" className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-floodrop-navy">See the full journey <ArrowRight size={17}/></Link>
+        </div>
+        <ol className="mt-6 grid gap-4 md:grid-cols-3">
+          {steps.map((step, index) => <li key={step.title} className="rounded-2xl border border-slate-200 bg-floodrop-canvas p-6">
+            <div className="flex items-center gap-3"><step.icon size={22} className="text-amber-700"/><h3 className="font-extrabold text-floodrop-navy">{index + 1}. {step.title}</h3></div>
+            <p className="mt-3 text-sm leading-6 text-slate-600">{step.body}</p>
+          </li>)}
+        </ol>
       </div>
     </section>
   );

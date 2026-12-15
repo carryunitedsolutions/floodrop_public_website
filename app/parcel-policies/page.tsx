@@ -1,7 +1,12 @@
 import type {Metadata} from 'next';
 import {LegalPage} from '@/components/legal/legal-page';
 
-export const metadata: Metadata = {title: 'Parcel Policies | Floodrop', description: 'Floodrop Parcel policies for liability, restricted items, cancellations and community safety.'};
+export const metadata: Metadata = {
+  title: 'Parcel Policies & Restricted Items | Floodrop',
+  description: 'Read Floodrop Parcel policies for restricted items, loss or damage, cancellations, refunds and community safety.',
+  keywords: ['Floodrop parcel policies', 'restricted parcel items', 'parcel cancellation policy', 'parcel loss and damage'],
+  alternates: {canonical: '/parcel-policies'},
+};
 
 export default function ParcelPoliciesPage() {
   return <LegalPage

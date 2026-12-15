@@ -41,6 +41,11 @@ button:not(:disabled), a[href] { cursor: pointer; }
 .nav-shadow { box-shadow: 0 14px 45px rgba(16, 33, 58, .08); }
 .text-balance { text-wrap: balance; }
 
+.legal-dot-pattern {
+  background-image: radial-gradient(circle, #f6b91a 0 2.5px, transparent 3px);
+  background-size: 12px 12px;
+}
+
 @keyframes float {
   0%, 100% { transform: translateY(0) rotate(-2deg); }
   50% { transform: translateY(-9px) rotate(1deg); }

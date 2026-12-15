@@ -1,8 +1,8 @@
 Floodrop Privacy Policy
 
-Carry United Solutions Private Limited (CIN: U62091BR2025PTC079837)
+Carry United Solutions Private Limited
 
-REVIEW DRAFT  |  Version 1.0  |  Effective date: to be approved before publication
+Version 1.0
 
 1. Scope and identity
 
@@ -58,7 +58,7 @@ The confirmed safeguards include HTTPS and restricted access. No system can guar
 
 14. Rights and account deletion
 
-Users may contact support to request access, correction, applicable erasure, consent withdrawal or grievance resolution, subject to identity verification and applicable law. Account deletion requests may be submitted through the website or email. Active transactions and legal obligations may require limited retention; this does not eliminate statutory data rights. Where applicable, users may exercise other rights provided by data protection law, including nomination and escalation to the competent authority.
+Users may contact support to request access, correction, applicable erasure, consent withdrawal or grievance resolution, subject to identity verification and applicable law. To request deletion of a Floodrop account and associated personal data, visit https://www.floodrop.com/delete-account or email support@floodrop.com with the subject "Floodrop account and data deletion request" and the mobile number registered with the account. Do not send Aadhaar or other identity documents, passwords or OTPs by email. Support will verify account ownership and explain the next steps. Account deletion is not merely deactivation; personal data no longer required for a lawful purpose should be deleted or appropriately anonymised. Active parcel journeys, payments, fraud prevention, disputes and legal obligations may require limited retention of specific records, which should be explained to the user. This does not eliminate statutory data rights. Where applicable, users may exercise other rights provided by data protection law, including nomination and escalation to the competent authority.
 
 15. Eligibility and changes
 

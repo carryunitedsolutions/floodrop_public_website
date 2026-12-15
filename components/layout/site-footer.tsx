@@ -1,12 +1,12 @@
-import {Facebook, Instagram, Linkedin, PackageOpen, Route, Smartphone, Twitter} from 'lucide-react';
+import {Facebook, Instagram, PackageOpen, Route, Smartphone} from 'lucide-react';
 import Link from 'next/link';
 import {Logo} from './logo';
 import {navigation} from './navigation';
 
-export function SiteFooter() {
+export function SiteFooter({showAppCta = false}: {showAppCta?: boolean}) {
   return (
-    <footer id="get-started">
-      <section className="bg-[#fff8df] px-5 py-20 sm:px-8 lg:py-24">
+    <footer id={showAppCta ? 'get-started' : undefined}>
+      {showAppCta && <section className="bg-[#fff8df] px-5 py-20 sm:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="text-center">
             <p className="text-sm font-black uppercase tracking-[.2em] text-amber-700">Get the Floodrop app</p>
@@ -34,18 +34,18 @@ export function SiteFooter() {
             </article>
           </div>
         </div>
-      </section>
+      </section>}
 
       <section className="bg-floodrop-navy px-5 text-white sm:px-8">
         <div className="mx-auto max-w-7xl py-14 lg:py-16">
           <div className="grid gap-12 border-b border-white/10 pb-14 sm:grid-cols-2 lg:grid-cols-[1.35fr_.7fr_.7fr_.8fr]">
             <div className="max-w-sm">
               <Logo light />
-              <p className="mt-5 font-medium leading-7 text-slate-300">Intercity parcels, thoughtfully connected through people and journeys already moving.</p>
+              <p className="mt-5 font-medium leading-7 text-slate-300">Send parcels super fast. Travellers earn extra.</p>
               <div className="mt-7 flex items-center gap-3">
-                {[Facebook, Twitter, Linkedin, Instagram].map((SocialIcon, index) => (
-                  <span key={index} className="grid size-11 place-items-center rounded-full border border-white/15 text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy" aria-label={['Facebook', 'Twitter', 'LinkedIn', 'Instagram'][index]} role="img"><SocialIcon size={19}/></span>
-                ))}
+                <a href="https://www.instagram.com/floodrop/" aria-label="Floodrop on Instagram" target="_blank" rel="noopener noreferrer" className="grid size-11 place-items-center rounded-full border border-white/15 text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-floodrop-amber"><Instagram size={19} aria-hidden="true" /></a>
+                <a href="https://www.facebook.com/profile.php?id=61597519594469" aria-label="Floodrop on Facebook" target="_blank" rel="noopener noreferrer" className="grid size-11 place-items-center rounded-full border border-white/15 text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-floodrop-amber"><Facebook size={19} aria-hidden="true" /></a>
+                <a href="https://x.com/floodropx" aria-label="Floodrop on X" target="_blank" rel="noopener noreferrer" className="grid size-11 place-items-center rounded-full border border-white/15 text-lg font-black text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-floodrop-amber"><span aria-hidden="true">𝕏</span></a>
               </div>
             </div>
 
@@ -59,10 +59,9 @@ export function SiteFooter() {
             <div>
               <h3 className="text-base font-black text-white">Parcel</h3>
               <nav className="mt-5 flex flex-col gap-3.5" aria-label="Footer parcel navigation">
-                <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/parcel#send">Send a parcel</Link>
-                <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/parcel#carry">Carry a parcel</Link>
-                <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/#safety">Parcel safety</Link>
-                <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/#faqs">Help & support</Link>
+                <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/send-a-parcel">Send a parcel</Link>
+                <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/carry-a-parcel">Carry a parcel</Link>
+                <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/help-support">Help & support</Link>
               </nav>
             </div>
 
@@ -70,6 +69,7 @@ export function SiteFooter() {
               <h3 className="text-base font-black text-white">Our Services</h3>
               <nav className="mt-5 flex flex-col gap-3.5" aria-label="Footer legal navigation">
                 <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/privacy">Parcel: Privacy Policy</Link>
+                <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/delete-account">Delete Account & Data</Link>
                 <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/platform-terms">Parcel: General Terms</Link>
                 <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/grievance">Parcel: Grievance Policy</Link>
                 <Link className="text-sm font-semibold text-slate-300 transition hover:text-floodrop-amber" href="/sender-terms">Parcel: Sender Terms</Link>

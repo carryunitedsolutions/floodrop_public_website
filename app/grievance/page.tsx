@@ -1,7 +1,12 @@
 import type {Metadata} from 'next';
 import {LegalPage} from '@/components/legal/legal-page';
 
-export const metadata: Metadata = {title: 'Grievance Redressal Policy | Floodrop', description: 'How to raise and escalate a grievance with Floodrop.'};
+export const metadata: Metadata = {
+  title: 'Grievance Redressal Policy | Floodrop',
+  description: 'Learn how to raise a complaint with Floodrop, understand the review process and escalate an unresolved concern.',
+  keywords: ['Floodrop grievance policy', 'raise Floodrop complaint', 'parcel complaint escalation'],
+  alternates: {canonical: '/grievance'},
+};
 
 export default function GrievancePage() {
   return <LegalPage

@@ -1,6 +1,7 @@
 'use client';
 
 import {useCallback, useEffect, useRef, useState} from 'react';
+import {useTranslations} from 'next-intl';
 import {heroBanners} from './hero-banner-data';
 import {HeroNavigation} from './hero-navigation';
 import {HeroSlide} from './hero-slide';
@@ -9,6 +10,7 @@ const AUTOPLAY_INTERVAL = 6_000;
 const SWIPE_THRESHOLD = 45;
 
 export function HeroSection() {
+  const t = useTranslations('Hero');
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
@@ -84,7 +86,14 @@ export function HeroSection() {
       <div aria-live="off" className="grid">
         {heroBanners.map((banner, index) => (
           <div className="col-start-1 row-start-1" id={`hero-slide-${banner.id}`} key={banner.id} role="tabpanel">
-            <HeroSlide active={activeIndex === index} banner={banner} index={index} reducedMotion={reducedMotion} />
+            <HeroSlide active={activeIndex === index} banner={{
+              ...banner,
+              eyebrow: t(`${banner.id}.eyebrow`),
+              heading: [t(`${banner.id}.firstLine`), t(`${banner.id}.secondLine`)],
+              description: t(`${banner.id}.description`),
+              primaryCta: {...banner.primaryCta, label: t(`${banner.id}.primaryCta`)},
+              secondaryCta: {...banner.secondaryCta, label: t(`${banner.id}.secondaryCta`)},
+            }} index={index} reducedMotion={reducedMotion} />
           </div>
         ))}
       </div>
