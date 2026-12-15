@@ -1,3 +1,4 @@
+import {BadgeCheck} from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import type {HeroBannerItem} from './hero-banner-data';
@@ -7,9 +8,10 @@ type HeroSlideProps = {
   banner: HeroBannerItem;
   index: number;
   reducedMotion: boolean;
+  verificationLabel?: string;
 };
 
-export function HeroSlide({active, banner, index, reducedMotion}: HeroSlideProps) {
+export function HeroSlide({active, banner, index, reducedMotion, verificationLabel}: HeroSlideProps) {
   const isLight = banner.theme === 'light';
   const Heading = index === 0 ? 'h1' : 'h2';
 
@@ -53,6 +55,13 @@ export function HeroSlide({active, banner, index, reducedMotion}: HeroSlideProps
               {banner.secondaryCta.label}
             </Link>
           </div>
+          {verificationLabel && (
+            <p className="mt-6 inline-flex max-w-full items-center gap-2 rounded-full border border-blue-200 bg-white/90 px-3 py-2 text-xs font-extrabold text-blue-900 sm:text-sm">
+              <Image alt="" aria-hidden="true" className="h-auto shrink-0 rounded-[2px]" height={16} src="/branding/indian_flag.png" width={24} />
+              <BadgeCheck aria-hidden="true" className="shrink-0 text-blue-600" size={20} />
+              <span>{verificationLabel}</span>
+            </p>
+          )}
         </div>
 
         <div className="relative flex min-h-[17rem] items-center justify-center sm:min-h-[21rem] md:min-h-[30rem]">
