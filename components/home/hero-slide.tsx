@@ -59,6 +59,7 @@ export function HeroSlide({active, banner, index, reducedMotion, verificationLab
             <p className="mt-6 inline-flex max-w-full items-center gap-2 rounded-full border border-blue-200 bg-white/90 px-3 py-2 text-xs font-extrabold text-blue-900 sm:text-sm">
               <Image alt="" aria-hidden="true" className="h-auto shrink-0 rounded-[2px]" height={16} src="/branding/indian_flag.png" width={24} />
               <BadgeCheck aria-hidden="true" className="shrink-0 text-blue-600" size={20} />
+              <Image alt="" aria-hidden="true" className="h-auto shrink-0" height={30} src="/aadhar_logo.png" width={47} />
               <span>{verificationLabel}</span>
             </p>
           )}

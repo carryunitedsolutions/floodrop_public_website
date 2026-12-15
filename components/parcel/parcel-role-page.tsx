@@ -20,9 +20,18 @@ export function ParcelRolePage({role}: {role: keyof typeof parcelRoleContent}) {
               {content.title}<span className="mt-2 block text-[#966000]">{content.accent}</span>
             </h1>
             <p className="mt-5 max-w-lg text-lg font-medium leading-8 text-slate-600">{content.description}</p>
-            <a className="mt-6 inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-floodrop-navy px-6 py-3 text-sm font-bold text-white transition hover:bg-floodrop-navy-soft focus-visible:outline-2 focus-visible:outline-offset-4" href={`#${stepId}`}>
-              {sender ? 'How to send a parcel' : 'How to carry a parcel'}<ArrowDown aria-hidden="true" size={17} />
-            </a>
+            <div className="mt-6">
+              <a className="inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-floodrop-navy px-6 py-3 text-sm font-bold text-white transition hover:bg-floodrop-navy-soft focus-visible:outline-2 focus-visible:outline-offset-4" href={`#${stepId}`}>
+                {sender ? 'How to send a parcel' : 'How to carry a parcel'}<ArrowDown aria-hidden="true" size={17} />
+              </a>
+            </div>
+            <div className="mt-5 flex w-fit max-w-full items-center gap-3 rounded-2xl border border-amber-200 bg-white px-4 py-3 shadow-sm">
+              <Image src="/aadhar_logo.png" alt="Aadhaar" width={62} height={40} className="h-10 w-auto shrink-0 object-contain" />
+              <div>
+                <p className="text-sm font-black text-floodrop-navy">{sender ? 'Verified traveller ID' : 'Easy Aadhaar verification'}</p>
+                <p className="mt-0.5 text-xs font-medium text-slate-600">{sender ? 'Travellers verify via DigiLocker' : 'Via DigiLocker, with your consent'}</p>
+              </div>
+            </div>
             <p className="mt-4 max-w-md text-xs leading-5 text-slate-600">{content.note}</p>
           </div>
           <div className="relative mx-auto w-full max-w-lg">

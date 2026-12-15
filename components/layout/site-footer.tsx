@@ -1,4 +1,5 @@
 import {Facebook, Instagram, PackageOpen, Route, Smartphone} from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 import {Logo} from './logo';
 import {navigation} from './navigation';
@@ -46,6 +47,16 @@ export function SiteFooter({showAppCta = false}: {showAppCta?: boolean}) {
                 <a href="https://www.instagram.com/floodrop/" aria-label="Floodrop on Instagram" target="_blank" rel="noopener noreferrer" className="grid size-11 place-items-center rounded-full border border-white/15 text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-floodrop-amber"><Instagram size={19} aria-hidden="true" /></a>
                 <a href="https://www.facebook.com/profile.php?id=61597519594469" aria-label="Floodrop on Facebook" target="_blank" rel="noopener noreferrer" className="grid size-11 place-items-center rounded-full border border-white/15 text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-floodrop-amber"><Facebook size={19} aria-hidden="true" /></a>
                 <a href="https://x.com/floodropx" aria-label="Floodrop on X" target="_blank" rel="noopener noreferrer" className="grid size-11 place-items-center rounded-full border border-white/15 text-lg font-black text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-floodrop-amber"><span aria-hidden="true">𝕏</span></a>
+              </div>
+              <div className="mt-7 space-y-4 border-t border-white/10 pt-5">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+                  <span className="text-xs font-semibold text-slate-300">Payments secured by</span>
+                  <Image src="/cashfree-white-logo.svg" alt="Cashfree" width={142} height={24} />
+                </div>
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+                  <span className="text-xs font-semibold text-slate-300">Aadhaar verification via</span>
+                  <Image src="/digilocker-white-logo.png" alt="DigiLocker" width={164} height={33} />
+                </div>
               </div>
             </div>
 
