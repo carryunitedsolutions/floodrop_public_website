@@ -93,7 +93,7 @@ export function HeroSection() {
               description: t(`${banner.id}.description`),
               primaryCta: {...banner.primaryCta, label: t(`${banner.id}.primaryCta`)},
               secondaryCta: {...banner.secondaryCta, label: t(`${banner.id}.secondaryCta`)},
-            }} index={index} reducedMotion={reducedMotion} verificationLabel={t(`${banner.id}.verification`)} />
+            }} getStartedLabel={t('getStarted')} index={index} reducedMotion={reducedMotion} verificationLabel={t(`${banner.id}.verification`)} />
           </div>
         ))}
       </div>

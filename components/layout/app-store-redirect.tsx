@@ -1,13 +1,29 @@
 'use client';
 
 import {ArrowLeft, ExternalLink, Smartphone} from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 import {useEffect, useState} from 'react';
+import {FLOODROP_PLAY_STORE_URL} from '@/lib/app-links';
 
 const STORE_URLS = {
-  android: process.env.NEXT_PUBLIC_FLOODROP_PLAY_STORE_URL,
+  android: FLOODROP_PLAY_STORE_URL,
   ios: process.env.NEXT_PUBLIC_FLOODROP_APP_STORE_URL,
 };
+
+function PlayStoreLink({className = ''}: {className?: string}) {
+  return (
+    <a
+      className={`inline-flex rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-floodrop-navy ${className}`}
+      href={STORE_URLS.android}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Get Floodrop on Google Play"
+    >
+      <Image src="/play_store.svg" alt="Get it on Google Play" width={150} height={45} priority />
+    </a>
+  );
+}
 
 type Platform = 'android' | 'ios' | 'desktop';
 
@@ -44,7 +60,7 @@ export function AppStoreRedirect() {
         {platform === null && <p className="mt-4 text-slate-600">Checking your device…</p>}
 
         {platform === 'android' && (selectedUrl
-          ? <><p className="mt-4 text-slate-600">Opening Google Play…</p><a className="mt-7 inline-flex items-center gap-2 rounded-xl bg-floodrop-navy px-6 py-3 font-bold text-white" href={selectedUrl}>Open Google Play <ExternalLink size={17} /></a></>
+          ? <><p className="mt-4 text-slate-600">Opening Google Play…</p><PlayStoreLink className="mt-7" /></>
           : <p className="mt-4 text-slate-600">The Google Play download link is not available yet. Please check back soon.</p>)}
 
         {platform === 'ios' && (selectedUrl
@@ -54,10 +70,9 @@ export function AppStoreRedirect() {
         {platform === 'desktop' && <>
           <p className="mt-4 text-slate-600">Open this link on your phone to go to the right app store.</p>
           <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
-            {STORE_URLS.android && <a className="inline-flex items-center justify-center gap-2 rounded-xl bg-floodrop-navy px-5 py-3 font-bold text-white" href={STORE_URLS.android}>Google Play <ExternalLink size={16} /></a>}
+            <PlayStoreLink />
             {STORE_URLS.ios && <a className="inline-flex items-center justify-center gap-2 rounded-xl bg-floodrop-amber px-5 py-3 font-bold text-floodrop-navy" href={STORE_URLS.ios}>App Store <ExternalLink size={16} /></a>}
           </div>
-          {!STORE_URLS.android && !STORE_URLS.ios && <p className="mt-4 text-sm font-medium text-slate-500">Store links will be available here soon.</p>}
         </>}
 
         <Link className="mx-auto mt-9 inline-flex items-center gap-2 text-sm font-bold text-floodrop-navy hover:underline" href="/"><ArrowLeft size={16} /> Back to home</Link>

@@ -6,12 +6,13 @@ import type {HeroBannerItem} from './hero-banner-data';
 type HeroSlideProps = {
   active: boolean;
   banner: HeroBannerItem;
+  getStartedLabel: string;
   index: number;
   reducedMotion: boolean;
   verificationLabel?: string;
 };
 
-export function HeroSlide({active, banner, index, reducedMotion, verificationLabel}: HeroSlideProps) {
+export function HeroSlide({active, banner, getStartedLabel, index, reducedMotion, verificationLabel}: HeroSlideProps) {
   const isLight = banner.theme === 'light';
   const Heading = index === 0 ? 'h1' : 'h2';
 
@@ -37,7 +38,7 @@ export function HeroSlide({active, banner, index, reducedMotion, verificationLab
             <span className="block">{banner.heading[1]}</span>
           </Heading>
           <p className="mt-5 max-w-lg text-base font-semibold leading-7 text-[#555555] sm:text-lg sm:leading-8">{banner.description}</p>
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Link
               className={`inline-flex min-h-12 items-center justify-center rounded-xl px-6 py-3.5 text-sm font-black transition focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#111111] ${
                 isLight ? 'bg-floodrop-amber text-[#111111] hover:bg-[#d99a00]' : 'bg-[#111111] text-white hover:bg-[#2c2c2c]'
@@ -53,6 +54,13 @@ export function HeroSlide({active, banner, index, reducedMotion, verificationLab
               tabIndex={active ? 0 : -1}
             >
               {banner.secondaryCta.label}
+            </Link>
+            <Link
+              className="inline-flex min-h-12 items-center justify-center rounded-xl border-2 border-[#111111] bg-transparent px-6 py-3.5 text-sm font-black text-[#111111] transition hover:bg-[#111111] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#111111]"
+              href="/get-started"
+              tabIndex={active ? 0 : -1}
+            >
+              {getStartedLabel}
             </Link>
           </div>
           {verificationLabel && (

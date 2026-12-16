@@ -1,6 +1,7 @@
 import {Facebook, Instagram, PackageOpen, Route, Smartphone} from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
+import {FLOODROP_PLAY_STORE_URL} from '@/lib/app-links';
 import {Logo} from './logo';
 import {navigation} from './navigation';
 
@@ -43,6 +44,18 @@ export function SiteFooter({showAppCta = false}: {showAppCta?: boolean}) {
             <div className="max-w-sm">
               <Logo light />
               <p className="mt-5 font-medium leading-7 text-slate-300">Send parcels super fast. Travellers earn extra.</p>
+              <div className="mt-7">
+                {/* <p className="mb-3 text-sm font-black text-white">Download the Floodrop app</p> */}
+                <a
+                  href={FLOODROP_PLAY_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Get Floodrop on Google Play"
+                  className="inline-flex rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-floodrop-amber"
+                >
+                  <Image src="/play_store.svg" alt="Get it on Google Play" width={150} height={45} />
+                </a>
+              </div>
               <div className="mt-7 flex items-center gap-3">
                 <a href="https://www.instagram.com/floodrop/" aria-label="Floodrop on Instagram" target="_blank" rel="noopener noreferrer" className="grid size-11 place-items-center rounded-full border border-white/15 text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-floodrop-amber"><Instagram size={19} aria-hidden="true" /></a>
                 <a href="https://www.facebook.com/profile.php?id=61597519594469" aria-label="Floodrop on Facebook" target="_blank" rel="noopener noreferrer" className="grid size-11 place-items-center rounded-full border border-white/15 text-slate-300 transition hover:border-floodrop-amber hover:bg-floodrop-amber hover:text-floodrop-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-floodrop-amber"><Facebook size={19} aria-hidden="true" /></a>

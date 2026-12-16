@@ -120,3 +120,126 @@ export const supportTopics = [
     ],
   },
 ] as const;
+
+export const supportTopicsHi = [
+  {
+    id: 'parcel-delivery',
+    label: 'Parcel और delivery',
+    description: 'Pickup, drop-off, देरी और parcel की condition',
+    questions: [
+      {
+        question: 'मेरा parcel देर से पहुँच रहा है। मुझे क्या करना चाहिए?',
+        answer: 'App में latest booking stage देखें। मदद चाहिए तो Profile → Help & support → Create ticket खोलें, Delivery चुनें और selector में paid parcel दिखे तो उसे link करें। क्या बदला है और handover कब होना था, यह साफ़-साफ़ लिखें।',
+      },
+      {
+        question: 'क्या support ticket के साथ अपना parcel जोड़ सकता हूँ?',
+        answer: 'हाँ। Parcel ticket बनाते समय आप अपने recent paid parcels में से किसी एक को optionally select कर सकते हैं। Unpaid offers नहीं दिखते। Parcel list में न हो तो general ticket बनाएँ और description में BKG reference लिखें।',
+      },
+      {
+        question: 'Pickup और delivery OTP कैसे काम करते हैं?',
+        answer: 'Physical pickup के समय sender matched traveller को pickup OTP देता है। Delivery पर receiver अलग drop-off OTP देता है। कोई भी OTP ticket, message या phone call में कभी share न करें।',
+      },
+      {
+        question: 'अगर receiver traveller से न मिल पाए तो क्या होगा?',
+        answer: 'Traveller Booking Details से receiver unavailable होने की report कर सकता है। इसके बाद sender app में उपलब्ध resolution चुन सकता है। Handover में फिर भी मदद चाहिए तो उस parcel से linked Delivery ticket बनाएँ।',
+      },
+      {
+        question: 'खोए या damaged parcel की report कैसे करूँ?',
+        answer: 'Ticket बनाएँ, उपलब्ध हो तो संबंधित paid parcel चुनें, सबसे सही topic select करें और बताएं कि क्या हुआ। Parcel photos या दूसरे useful evidence संभालकर रखें। In-transit parcel ले जा रहे eligible traveller को app में “Parcel lost” option दिख सकता है; report से investigation शुरू होती है, parcel अपने-आप lost mark नहीं होता।',
+      },
+      {
+        question: 'Live location क्यों नहीं दिख रही?',
+        answer: 'Live location sharing optional है। App में booking stage और handover updates देखें। Parcel की progress clear न हो तो booking reference के साथ Delivery ticket बनाएँ।',
+      },
+    ],
+  },
+  {
+    id: 'journey-earnings',
+    label: 'Journey और earnings',
+    description: 'Traveller trips, offers, payments और payouts',
+    questions: [
+      {
+        question: 'मेरी journey बदल गई या cancel हो गई। मदद कैसे मिलेगी?',
+        answer: 'App में जल्द से जल्द change update या report करें। Booking या Delivery topic में ticket बनाएँ और JRN reference, departure date और linked BKG reference लिखें। Parcel pickup कर चुके हैं तो उसे सुरक्षित रखें और support instructions follow करें।',
+      },
+      {
+        question: 'मुझे parcel offers क्यों नहीं मिल रहे?',
+        answer: 'Offers route, schedule, available capacity और sender demand पर depend करते हैं। Published journey की details सही हैं या नहीं, check करें। किसी particular journey में issue हो तो Create ticket में Booking चुनें और JRN reference लिखें।',
+      },
+      {
+        question: 'क्या हर parcel offer accept करना जरूरी है?',
+        answer: 'नहीं। पहले parcel details, route, meeting points और earning review करें। वही offer accept करें जिसे आप अपनी planned journey पर safely ले जा सकते हैं।',
+      },
+      {
+        question: 'Accepted parcel कब confirm होता है?',
+        answer: 'सिर्फ offer से capacity reserve नहीं होती। पहले traveller accept करता है, फिर sender payment करता है। Payment confirm होने के बाद parcel journey के लिए committed होता है।',
+      },
+      {
+        question: 'मेरी traveller earning कब मिलेगी?',
+        answer: 'Accept करने से पहले earning दिखाई जाती है। Successful delivery, confirmed sender payment और जरूरी checks के बाद payout eligible होता है। App में payout status follow करें या support ticket में Payment चुनें।',
+      },
+      {
+        question: 'Journey publish करने के लिए travel proof जरूरी है?',
+        answer: 'Travel ticket या proof image अभी optional है। उपलब्ध होने पर app eligible journey में इसे जोड़ने देता है। Upload में मदद चाहिए तो Booking चुनें और JRN reference लिखें।',
+      },
+    ],
+  },
+  {
+    id: 'identity-account',
+    label: 'Identity और account',
+    description: 'Traveller KYC, sign-in और account access',
+    questions: [
+      {
+        question: 'Traveller verify कैसे होता है?',
+        answer: 'भारत में travellers अपनी सहमति से DigiLocker के जरिए Aadhaar verify करते हैं और live selfie check पूरा करते हैं। Journey publish करने या parcel accept करने से पहले जरूरी verification पूरा होना चाहिए।',
+      },
+      {
+        question: 'DigiLocker या selfie check fail हो गया। क्या select करूँ?',
+        answer: 'Create ticket खोलकर KYC and identity चुनें। कौन-सा step fail हुआ और app में क्या error दिखा, यह लिखें। Ticket description में पूरा Aadhaar number, OTP या selfie paste न करें।',
+      },
+      {
+        question: 'क्या senders को travellers जैसा KYC करना पड़ता है?',
+        answer: 'Parcel carry करने से पहले traveller identity verification जरूरी है। मौजूदा flow में sender और receiver का government-ID verification optional है।',
+      },
+      {
+        question: 'App में sign in नहीं हो रहा। Support से कैसे संपर्क करूँ?',
+        answer: 'Account access help के लिए +91 99557 39557 पर call करें। Sign in होने के बाद Profile → Help & support से Account ticket बना सकते हैं। Login OTP या password किसी से share न करें।',
+      },
+    ],
+  },
+  {
+    id: 'tickets-contact',
+    label: 'Tickets और contact',
+    description: 'Support request बनाएँ, follow करें और close करें',
+    questions: [
+      {
+        question: 'Support ticket कैसे बनाऊँ?',
+        answer: 'Floodrop mobile app में Profile → Help & support → Create ticket पर जाएँ। Parcel चुनें, topic select करें, चाहें तो paid parcel link करें, फिर छोटा title और clear description लिखें।',
+      },
+      {
+        question: 'कौन-सा topic चुनना चाहिए?',
+        answer: 'सबसे नज़दीकी topic चुनें: journey या offer के लिए Booking; pickup या drop-off के लिए Delivery; पैसे के सवालों के लिए Payment या Refund; verification के लिए KYC and identity; sign-in के लिए Account; safety concern के लिए Safety। कोई match न हो तो Other चुनें।',
+      },
+      {
+        question: 'Support को issue समझने के लिए कौन-सी details चाहिए?',
+        answer: 'Relevant हो तो BKG या JRN reference, date, आपकी expectation, असल में क्या हुआ और app में दिखा message लिखें। Parcel selector eligible paid parcel को directly link कर सकता है। OTP, password, card PIN या पूरा Aadhaar number कभी न लिखें।',
+      },
+      {
+        question: 'Ticket के replies कहाँ देख सकता हूँ?',
+        answer: 'Profile → Help & support खोलें, अपना ticket चुनें और उसकी conversation में reply पढ़ें या भेजें। Team के काम करने के दौरान वहीं status follow कर सकते हैं।',
+      },
+      {
+        question: 'क्या एक parcel के लिए दो tickets खोल सकता हूँ?',
+        answer: 'Selected parcel पर active ticket पहले से है तो app वही conversation खोल देता है। अपना update वहीं जोड़ें ताकि support team के पास पूरी history एक जगह रहे।',
+      },
+      {
+        question: 'क्या ticket close कर सकता हूँ?',
+        answer: 'हाँ। Active ticket को उसकी conversation से close कर सकते हैं। Closing permanent है, इसलिए बाद में उस ticket पर और reply नहीं जोड़ पाएँगे।',
+      },
+      {
+        question: 'क्या ticket बनाने के बजाय call कर सकता हूँ?',
+        answer: 'हाँ। +91 99557 39557 पर call करें। Parcel, journey और KYC questions के लिए ticket से सही topic, optional linked parcel और app में follow करने लायक conversation मिलती है।',
+      },
+    ],
+  },
+] as const;

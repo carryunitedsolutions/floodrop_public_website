@@ -21,10 +21,9 @@ Open `http://localhost:3000`.
 
 ## App store redirect
 
-The `/get-started` route detects Android and iOS browsers and opens the matching app listing when its URL is configured. Set these build-time environment variables when the listings are published:
+The `/get-started` route detects Android and iOS browsers and opens the matching app listing. The published Android listing is linked directly. Set this build-time environment variable when the iOS listing is published:
 
-- `NEXT_PUBLIC_FLOODROP_PLAY_STORE_URL` — exact Google Play listing URL
 - `NEXT_PUBLIC_FLOODROP_APP_STORE_URL` — exact Apple App Store listing URL
 
-Until then, the route shows a short availability message instead of sending visitors to an unverified store listing. Desktop visitors can choose either store once the URLs are configured.
+Until then, iOS visitors see a short availability message. Desktop visitors can open the Google Play listing and will also see the App Store option once it is configured.
 # floodrop_public_website
